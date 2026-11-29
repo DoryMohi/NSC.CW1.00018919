@@ -1,0 +1,21 @@
+record_id,reported_at,tlp_level,severity,reporting_org,indicator_value,analyst_notes
+1,2026-02-13T08:53:00Z,AMBER,low,Example Bank Beta,sha256:bb049a79d7a7a3cc8c3d5f169293de8fc88b28756bad6be28e7aa6e99f199504,Malware sample found on a test workstation (fictional).
+2,2026-10-01T10:33:00Z,RED,medium,Example Bank Alpha,sha256:d094499602f0ee99731c94521919e93ad11745ad498893101c593af514aa4e71,Malware sample found on a test workstation (fictional).
+3,2026-09-05T08:35:00Z,AMBER,medium,Sample Credit Union,domain:login-6696.example.test,Phishing email impersonating the help desk (fictional).
+4,2026-10-21T03:23:00Z,RED,low,Example Payments Ltd,ip:203.0.113.138,Phishing email impersonating the help desk (fictional).
+5,2026-04-15T17:06:00Z,RED,medium,Demo Insurance Co,domain:login-1405.example.test,Phishing email impersonating the help desk (fictional).
+6,2026-05-13T08:40:00Z,RED,critical,Example Bank Alpha,domain:login-9166.example.test,Customers received a fake login page by SMS (fictional).
+7,2026-06-04T21:34:00Z,RED,critical,Demo Insurance Co,domain:login-7880.example.test,Repeated failed logins from one address (fictional).
+8,2026-06-24T11:13:00Z,CLEAR,medium,Example Bank Beta,ip:203.0.113.134,Customers received a fake login page by SMS (fictional).
+9,2026-09-19T03:55:00Z,RED,critical,Example Bank Beta,domain:login-4750.example.test,Customers received a fake login page by SMS (fictional).
+10,2026-08-17T03:55:00Z,RED,critical,Demo Insurance Co,domain:login-7587.example.test,Phishing email impersonating the help desk (fictional).
+11,2026-07-19T13:47:00Z,RED,critical,Sample Credit Union,ip:198.51.100.213,Phishing email impersonating the help desk (fictional).
+12,2026-01-04T09:03:00Z,CLEAR,medium,Demo Insurance Co,domain:login-9567.example.test,Malware sample found on a test workstation (fictional).
+13,2026-05-12T01:10:00Z,GREEN,high,Sample Credit Union,domain:login-9376.example.test,Malware sample found on a test workstation (fictional).
+14,2026-10-22T04:03:00Z,RED,low,Example Payments Ltd,domain:login-8498.example.test,Customers received a fake login page by SMS (fictional).
+15,2026-06-09T15:14:00Z,AMBER,critical,Example Bank Beta,domain:login-8850.example.test,Customers received a fake login page by SMS (fictional).
+16,2026-08-25T03:06:00Z,AMBER,critical,Example Payments Ltd,ip:192.0.2.192,Malware sample found on a test workstation (fictional).
+17,2026-02-23T06:54:00Z,RED,low,Example Bank Alpha,ip:198.51.100.149,Repeated failed logins from one address (fictional).
+18,2026-01-31T05:50:00Z,GREEN,medium,Example Bank Alpha,sha256:a2aa216ac1f6192bab21512244becdcef4d475ec8be40e7fc07991d40b6ec6f3,Phishing email impersonating the help desk (fictional).
+19,2026-02-26T08:19:00Z,CLEAR,high,Demo Insurance Co,sha256:f000e394b870e4e1b093e3b47df2fc58dc56dc87f32efa03ed1ba5c8c4ffc64e,Suspicious outbound traffic to an unknown host (fictional).
+20,2026-07-18T17:18:00Z,GREEN,critical,Demo Insurance Co,ip:203.0.113.225,Repeated failed logins from one address (fictional).

@@ -1,0 +1,25 @@
+Command: python -m unittest tests.test_binding -v
+Date: Sun Nov 29 18:19:15 +05 2026
+Python: Python 3.15.2
+
+test_different_key_is_refused (tests.test_binding.TestCtrBinding.test_different_key_is_refused) ... ok
+test_different_mode_with_the_same_key_bytes_is_refused (tests.test_binding.TestCtrBinding.test_different_mode_with_the_same_key_bytes_is_refused) ... ok
+test_marker_nonce_is_recorded (tests.test_binding.TestCtrBinding.test_marker_nonce_is_recorded) ... ok
+test_missing_key_check_is_refused (tests.test_binding.TestCtrBinding.test_missing_key_check_is_refused) ... ok
+test_records_without_marker_are_refused (tests.test_binding.TestCtrBinding.test_records_without_marker_are_refused) ... ok
+test_refused_open_closes_the_database_connection (tests.test_binding.TestCtrBinding.test_refused_open_closes_the_database_connection) ... ok
+test_reopening_with_same_mode_and_key_works (tests.test_binding.TestCtrBinding.test_reopening_with_same_mode_and_key_works) ... ok
+test_stored_mode_name_must_match_even_with_the_right_key (tests.test_binding.TestCtrBinding.test_stored_mode_name_must_match_even_with_the_right_key) ... ok
+test_different_key_is_refused (tests.test_binding.TestGcmBinding.test_different_key_is_refused) ... ok
+test_different_mode_with_the_same_key_bytes_is_refused (tests.test_binding.TestGcmBinding.test_different_mode_with_the_same_key_bytes_is_refused) ... ok
+test_marker_nonce_is_recorded (tests.test_binding.TestGcmBinding.test_marker_nonce_is_recorded) ... ok
+test_missing_key_check_is_refused (tests.test_binding.TestGcmBinding.test_missing_key_check_is_refused) ... ok
+test_records_without_marker_are_refused (tests.test_binding.TestGcmBinding.test_records_without_marker_are_refused) ... ok
+test_refused_open_closes_the_database_connection (tests.test_binding.TestGcmBinding.test_refused_open_closes_the_database_connection) ... ok
+test_reopening_with_same_mode_and_key_works (tests.test_binding.TestGcmBinding.test_reopening_with_same_mode_and_key_works) ... ok
+test_stored_mode_name_must_match_even_with_the_right_key (tests.test_binding.TestGcmBinding.test_stored_mode_name_must_match_even_with_the_right_key) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.054s
+
+OK

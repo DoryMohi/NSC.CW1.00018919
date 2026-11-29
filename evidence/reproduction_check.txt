@@ -1,0 +1,247 @@
+Reproduction check (clean temporary copy)
+Started: Sun Nov 29 18:20:11 +05 2026
+Temporary copy: /var/folders/1v/2qdzfl_50d9651rlm4b332rh0000gn/T/tmp.PWcqCHlFb7
+System: Darwin 27.2.0 arm64
+python3: Python 3.15.2
+Files copied:       47
+
+$ python3 -m venv .venv
+[exit code 0]
+
+$ .venv/bin/python -m pip install -r requirements.txt
+Collecting cffi==2.1.1 (from -r requirements.txt (line 1))
+  Using cached cffi-2.1.1-cp315-cp315-macosx_11_0_arm64.whl.metadata (2.5 kB)
+Collecting cryptography==50.0.2 (from -r requirements.txt (line 2))
+  Using cached cryptography-50.0.2-cp315-abi3.abi3t-macosx_11_0_arm64.whl.metadata (4.4 kB)
+Collecting pycparser==3.12 (from -r requirements.txt (line 3))
+  Using cached pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Using cached cffi-2.1.1-cp315-cp315-macosx_11_0_arm64.whl (185 kB)
+Using cached cryptography-50.0.2-cp315-abi3.abi3t-macosx_11_0_arm64.whl (4.1 MB)
+Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+Installing collected packages: pycparser, cffi, cryptography
+
+Successfully installed cffi-2.1.1 cryptography-50.0.2 pycparser-3.12
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: /private/var/folders/1v/2qdzfl_50d9651rlm4b332rh0000gn/T/tmp.PWcqCHlFb7/.venv/bin/python -m pip install --upgrade pip
+[exit code 0]
+
+$ .venv/bin/python -c import sys, cryptography; print('python', sys.version.split()[0]); print('cryptography', cryptography.__version__)
+python 3.15.2
+cryptography 50.0.2
+[exit code 0]
+
+$ .venv/bin/python -m unittest discover -s tests -v
+test_different_key_is_refused (test_binding.TestCtrBinding.test_different_key_is_refused) ... ok
+test_different_mode_with_the_same_key_bytes_is_refused (test_binding.TestCtrBinding.test_different_mode_with_the_same_key_bytes_is_refused) ... ok
+test_marker_nonce_is_recorded (test_binding.TestCtrBinding.test_marker_nonce_is_recorded) ... ok
+test_missing_key_check_is_refused (test_binding.TestCtrBinding.test_missing_key_check_is_refused) ... ok
+test_records_without_marker_are_refused (test_binding.TestCtrBinding.test_records_without_marker_are_refused) ... ok
+test_refused_open_closes_the_database_connection (test_binding.TestCtrBinding.test_refused_open_closes_the_database_connection) ... ok
+test_reopening_with_same_mode_and_key_works (test_binding.TestCtrBinding.test_reopening_with_same_mode_and_key_works) ... ok
+test_stored_mode_name_must_match_even_with_the_right_key (test_binding.TestCtrBinding.test_stored_mode_name_must_match_even_with_the_right_key) ... ok
+test_different_key_is_refused (test_binding.TestGcmBinding.test_different_key_is_refused) ... ok
+test_different_mode_with_the_same_key_bytes_is_refused (test_binding.TestGcmBinding.test_different_mode_with_the_same_key_bytes_is_refused) ... ok
+test_marker_nonce_is_recorded (test_binding.TestGcmBinding.test_marker_nonce_is_recorded) ... ok
+test_missing_key_check_is_refused (test_binding.TestGcmBinding.test_missing_key_check_is_refused) ... ok
+test_records_without_marker_are_refused (test_binding.TestGcmBinding.test_records_without_marker_are_refused) ... ok
+test_refused_open_closes_the_database_connection (test_binding.TestGcmBinding.test_refused_open_closes_the_database_connection) ... ok
+test_reopening_with_same_mode_and_key_works (test_binding.TestGcmBinding.test_reopening_with_same_mode_and_key_works) ... ok
+test_stored_mode_name_must_match_even_with_the_right_key (test_binding.TestGcmBinding.test_stored_mode_name_must_match_even_with_the_right_key) ... ok
+test_changed_ciphertext_is_accepted_silently (test_ctr.TestCtr.test_changed_ciphertext_is_accepted_silently) ... ok
+test_no_length_expansion (test_ctr.TestCtr.test_no_length_expansion) ... ok
+test_nonce_reuse_leaks_xor_of_plaintexts (test_ctr.TestCtr.test_nonce_reuse_leaks_xor_of_plaintexts) ... ok
+test_other_record_context_is_not_detected (test_ctr.TestCtr.test_other_record_context_is_not_detected) ... ok
+test_round_trip (test_ctr.TestCtr.test_round_trip) ... ok
+test_same_text_gives_different_blobs (test_ctr.TestCtr.test_same_text_gives_different_blobs) ... ok
+test_short_blob_is_format_error (test_ctr.TestCtr.test_short_blob_is_format_error) ... ok
+test_targeted_edit_is_accepted (test_ctr.TestCtr.test_targeted_edit_is_accepted) ... ok
+test_wrong_key_gives_garbage_without_error (test_ctr.TestCtr.test_wrong_key_gives_garbage_without_error) ... ok
+test_check_happens_before_any_encryption (test_ctr.TestCtrCounterLimit.test_check_happens_before_any_encryption) ... ok
+test_limit_counts_utf8_bytes_not_characters (test_ctr.TestCtrCounterLimit.test_limit_counts_utf8_bytes_not_characters) ... ok
+test_limit_is_2_to_the_32_blocks_of_16_bytes (test_ctr.TestCtrCounterLimit.test_limit_is_2_to_the_32_blocks_of_16_bytes) ... ok
+test_message_exactly_at_the_limit_is_accepted (test_ctr.TestCtrCounterLimit.test_message_exactly_at_the_limit_is_accepted) ... ok
+test_message_one_byte_over_the_limit_is_refused (test_ctr.TestCtrCounterLimit.test_message_one_byte_over_the_limit_is_refused) ... ok
+test_why_the_limit_exists_library_carries_into_the_nonce (test_ctr.TestCtrCounterLimit.test_why_the_limit_exists_library_carries_into_the_nonce) ... ok
+test_aad_boundaries_are_unambiguous (test_gcm.TestGcm.test_aad_boundaries_are_unambiguous) ... ok
+test_changed_ciphertext_is_rejected (test_gcm.TestGcm.test_changed_ciphertext_is_rejected) ... ok
+test_changed_severity_is_rejected (test_gcm.TestGcm.test_changed_severity_is_rejected) ... ok
+test_changed_tag_is_rejected (test_gcm.TestGcm.test_changed_tag_is_rejected) ... ok
+test_other_record_id_is_rejected (test_gcm.TestGcm.test_other_record_id_is_rejected) ... ok
+test_round_trip (test_gcm.TestGcm.test_round_trip) ... ok
+test_same_text_gives_different_blobs (test_gcm.TestGcm.test_same_text_gives_different_blobs) ... ok
+test_short_blob_is_format_error (test_gcm.TestGcm.test_short_blob_is_format_error) ... ok
+test_wrong_key_is_rejected (test_gcm.TestGcm.test_wrong_key_is_rejected) ... ok
+test_every_aad_component_is_authenticated (test_gcm.TestGcmAadCoverage.test_every_aad_component_is_authenticated) ... ok
+test_format_version_byte_is_authenticated (test_gcm.TestGcmAadCoverage.test_format_version_byte_is_authenticated) ... ok
+test_existing_key_is_not_overwritten (test_keys.TestKeys.test_existing_key_is_not_overwritten) ... ok
+test_key_file_has_correct_length (test_keys.TestKeys.test_key_file_has_correct_length) ... ok
+test_two_keys_are_different (test_keys.TestKeys.test_two_keys_are_different) ... ok
+test_wrong_length_key_is_rejected (test_keys.TestKeys.test_wrong_length_key_is_rejected) ... ok
+test_empty_text (test_negative.TestCtrEdgeCases.test_empty_text) ... ok
+test_non_ascii_text (test_negative.TestCtrEdgeCases.test_non_ascii_text) ... ok
+test_modified_nonce_is_not_detected_but_gives_different_text (test_negative.TestCtrNegative.test_modified_nonce_is_not_detected_but_gives_different_text) ... ok
+test_truncated_ciphertext_is_not_detected (test_negative.TestCtrNegative.test_truncated_ciphertext_is_not_detected) ... ok
+test_unknown_version_is_format_error (test_negative.TestCtrNegative.test_unknown_version_is_format_error) ... ok
+test_empty_text (test_negative.TestGcmEdgeCases.test_empty_text) ... ok
+test_non_ascii_text (test_negative.TestGcmEdgeCases.test_non_ascii_text) ... ok
+test_modified_nonce_is_rejected (test_negative.TestGcmNegative.test_modified_nonce_is_rejected) ... ok
+test_tag_removed_completely_is_rejected (test_negative.TestGcmNegative.test_tag_removed_completely_is_rejected) ... ok
+test_truncated_ciphertext_is_rejected (test_negative.TestGcmNegative.test_truncated_ciphertext_is_rejected) ... ok
+test_unknown_version_is_format_error (test_negative.TestGcmNegative.test_unknown_version_is_format_error) ... ok
+test_100000_encryptions_give_100000_different_nonces (test_nonces.TestCtrNonceScale.test_100000_encryptions_give_100000_different_nonces) ... ok
+test_vault_stores_only_distinct_nonces_after_adds_and_updates (test_nonces.TestCtrNonceScale.test_vault_stores_only_distinct_nonces_after_adds_and_updates) ... ok
+test_100000_encryptions_give_100000_different_nonces (test_nonces.TestGcmNonceScale.test_100000_encryptions_give_100000_different_nonces) ... ok
+test_vault_stores_only_distinct_nonces_after_adds_and_updates (test_nonces.TestGcmNonceScale.test_vault_stores_only_distinct_nonces_after_adds_and_updates) ... ok
+test_add_record_rejects_nonce_already_in_database (test_vault.TestVaultCtr.test_add_record_rejects_nonce_already_in_database) ... ok
+test_add_record_rejects_nonce_repeated_within_one_record (test_vault.TestVaultCtr.test_add_record_rejects_nonce_repeated_within_one_record) ... ok
+test_all_nonces_are_unique_and_recorded (test_vault.TestVaultCtr.test_all_nonces_are_unique_and_recorded) ... ok
+test_changed_ciphertext_is_not_detected (test_vault.TestVaultCtr.test_changed_ciphertext_is_not_detected) ... ok
+test_changed_reported_at_is_not_detected (test_vault.TestVaultCtr.test_changed_reported_at_is_not_detected) ... ok
+test_changed_severity_is_not_detected (test_vault.TestVaultCtr.test_changed_severity_is_not_detected) ... ok
+test_changed_tlp_level_is_not_detected (test_vault.TestVaultCtr.test_changed_tlp_level_is_not_detected) ... ok
+test_ciphertext_moved_to_a_different_field_is_not_detected (test_vault.TestVaultCtr.test_ciphertext_moved_to_a_different_field_is_not_detected) ... ok
+test_deleted_record_is_not_detected (test_vault.TestVaultCtr.test_deleted_record_is_not_detected) ... ok
+test_file_does_not_contain_sensitive_text (test_vault.TestVaultCtr.test_file_does_not_contain_sensitive_text) ... ok
+test_records_round_trip (test_vault.TestVaultCtr.test_records_round_trip) ... ok
+test_registering_a_used_nonce_is_refused (test_vault.TestVaultCtr.test_registering_a_used_nonce_is_refused) ... ok
+test_rollback_to_older_valid_copy_is_not_detected (test_vault.TestVaultCtr.test_rollback_to_older_valid_copy_is_not_detected) ... ok
+test_swapped_notes_are_not_detected (test_vault.TestVaultCtr.test_swapped_notes_are_not_detected) ... ok
+test_update_gives_every_field_a_fresh_nonce (test_vault.TestVaultCtr.test_update_gives_every_field_a_fresh_nonce) ... ok
+test_update_rejects_reused_nonce_and_keeps_old_record (test_vault.TestVaultCtr.test_update_rejects_reused_nonce_and_keeps_old_record) ... ok
+test_update_uses_new_nonces (test_vault.TestVaultCtr.test_update_uses_new_nonces) ... ok
+test_add_record_rejects_nonce_already_in_database (test_vault.TestVaultGcm.test_add_record_rejects_nonce_already_in_database) ... ok
+test_add_record_rejects_nonce_repeated_within_one_record (test_vault.TestVaultGcm.test_add_record_rejects_nonce_repeated_within_one_record) ... ok
+test_all_nonces_are_unique_and_recorded (test_vault.TestVaultGcm.test_all_nonces_are_unique_and_recorded) ... ok
+test_changed_ciphertext_is_detected (test_vault.TestVaultGcm.test_changed_ciphertext_is_detected) ... ok
+test_changed_reported_at_is_detected (test_vault.TestVaultGcm.test_changed_reported_at_is_detected) ... ok
+test_changed_severity_is_detected (test_vault.TestVaultGcm.test_changed_severity_is_detected) ... ok
+test_changed_tlp_level_is_detected (test_vault.TestVaultGcm.test_changed_tlp_level_is_detected) ... ok
+test_ciphertext_moved_to_a_different_field_is_detected_by_field_name_alone (test_vault.TestVaultGcm.test_ciphertext_moved_to_a_different_field_is_detected_by_field_name_alone) ... ok
+test_deleted_record_is_not_detected (test_vault.TestVaultGcm.test_deleted_record_is_not_detected) ... ok
+test_file_does_not_contain_sensitive_text (test_vault.TestVaultGcm.test_file_does_not_contain_sensitive_text) ... ok
+test_records_round_trip (test_vault.TestVaultGcm.test_records_round_trip) ... ok
+test_registering_a_used_nonce_is_refused (test_vault.TestVaultGcm.test_registering_a_used_nonce_is_refused) ... ok
+test_rollback_to_older_valid_copy_is_not_detected (test_vault.TestVaultGcm.test_rollback_to_older_valid_copy_is_not_detected) ... ok
+test_same_field_moved_to_other_record_is_detected_by_record_id_alone (test_vault.TestVaultGcm.test_same_field_moved_to_other_record_is_detected_by_record_id_alone) ... ok
+test_swapped_notes_are_detected (test_vault.TestVaultGcm.test_swapped_notes_are_detected) ... ok
+test_update_gives_every_field_a_fresh_nonce (test_vault.TestVaultGcm.test_update_gives_every_field_a_fresh_nonce) ... ok
+test_update_rejects_reused_nonce_and_keeps_old_record (test_vault.TestVaultGcm.test_update_rejects_reused_nonce_and_keeps_old_record) ... ok
+test_update_uses_new_nonces (test_vault.TestVaultGcm.test_update_uses_new_nonces) ... ok
+test_wrong_key_is_refused_when_opening (test_vault.TestVaultGcm.test_wrong_key_is_refused_when_opening) ... ok
+
+----------------------------------------------------------------------
+Ran 97 tests in 1.818s
+
+OK
+[exit code 0]
+
+$ .venv/bin/python -m src.demo
+======================================================================
+MODE: AES-GCM
+======================================================================
+
+Attack: Flip one bit in the encrypted notes of record 2
+  Result: DETECTED - authentication failed. No data was returned.
+
+Attack: Change the plaintext severity of record 2 to 'low'
+  Result: DETECTED - authentication failed. No data was returned.
+
+Attack: Copy another record's encrypted notes into record 2
+  Result: DETECTED - authentication failed. No data was returned.
+
+======================================================================
+MODE: AES-CTR
+======================================================================
+
+Attack: Flip one bit in the encrypted notes of record 2
+  Result: NOT DETECTED - the program accepted the data.
+  severity : medium (original: medium)
+  notes    : 'Malware!sample found on a test workstation (fictional).'
+  original : 'Malware sample found on a test workstation (fictional).'
+
+Attack: Change the plaintext severity of record 2 to 'low'
+  Result: NOT DETECTED - the program accepted the data.
+  severity : low (original: medium)
+  notes    : 'Malware sample found on a test workstation (fictional).'
+  original : 'Malware sample found on a test workstation (fictional).'
+
+Attack: Copy another record's encrypted notes into record 2
+  Result: NOT DETECTED - the program accepted the data.
+  severity : medium (original: medium)
+  notes    : 'Phishing email impersonating the help desk (fictional).'
+  original : 'Malware sample found on a test workstation (fictional).'
+  donor    : 'Phishing email impersonating the help desk (fictional).' (record 3)
+
+[exit code 0]
+
+$ .venv/bin/python -m src.real_data_demo
+======================================================================
+MODE: AES-GCM - 5 real records from data/feodo_ipblocklist.csv
+======================================================================
+Round trip (all records decrypt to the original): PASS
+Real IP addresses readable in the database file: 0 of 5
+
+Attack: Flip one bit in the encrypted notes of record 2
+  Result: DETECTED - authentication failed. No data was returned.
+
+Attack: Change the plaintext severity of record 2 to 'low'
+  Result: DETECTED - authentication failed. No data was returned.
+
+Attack: Copy another record's encrypted notes into record 2
+  Result: DETECTED - authentication failed. No data was returned.
+
+======================================================================
+MODE: AES-CTR - 5 real records from data/feodo_ipblocklist.csv
+======================================================================
+Round trip (all records decrypt to the original): PASS
+Real IP addresses readable in the database file: 0 of 5
+
+Attack: Flip one bit in the encrypted notes of record 2
+  Result: NOT DETECTED - the program accepted the data.
+  severity : high (original: high)
+  notes    : 'Botnet B2 server for QakBot; status online; last online 2026-03-12.'
+  original : 'Botnet C2 server for QakBot; status online; last online 2026-03-12.'
+
+Attack: Change the plaintext severity of record 2 to 'low'
+  Result: NOT DETECTED - the program accepted the data.
+  severity : low (original: high)
+  notes    : 'Botnet C2 server for QakBot; status online; last online 2026-03-12.'
+  original : 'Botnet C2 server for QakBot; status online; last online 2026-03-12.'
+
+Attack: Copy another record's encrypted notes into record 2
+  Result: NOT DETECTED - the program accepted the data.
+  severity : high (original: high)
+  notes    : 'Botnet C2 server for Emotet; status offline; last online 2026-03-07.'
+  original : 'Botnet C2 server for QakBot; status online; last online 2026-03-12.'
+
+[exit code 0]
+
+$ .venv/bin/python -m src.make_sample_data
+wrote 20 fictional records to data/sample_records.csv
+[exit code 0]
+
+$ wc -l data/sample_records.csv
+      21 data/sample_records.csv
+[exit code 0]
+
+$ .venv/bin/python -m benchmarks.run_benchmark
+done: AES-GCM 64 bytes
+done: AES-CTR 64 bytes
+done: AES-GCM 1024 bytes
+done: AES-CTR 1024 bytes
+done: AES-GCM 65536 bytes
+done: AES-CTR 65536 bytes
+done: AES-GCM 1048576 bytes
+done: AES-CTR 1048576 bytes
+done: AES-GCM 10485760 bytes
+done: AES-CTR 10485760 bytes
+[exit code 0]
+
+$ wc -l benchmarks/results/raw_timings.csv benchmarks/results/summary.csv
+     601 benchmarks/results/raw_timings.csv
+      21 benchmarks/results/summary.csv
+     622 total
+[exit code 0]
+
+Finished: Sun Nov 29 18:20:17 +05 2026

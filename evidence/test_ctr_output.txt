@@ -1,0 +1,24 @@
+Command: python -m unittest tests.test_ctr -v
+Date: Sun Nov 29 18:19:15 +05 2026
+Python: Python 3.15.2
+
+test_changed_ciphertext_is_accepted_silently (tests.test_ctr.TestCtr.test_changed_ciphertext_is_accepted_silently) ... ok
+test_no_length_expansion (tests.test_ctr.TestCtr.test_no_length_expansion) ... ok
+test_nonce_reuse_leaks_xor_of_plaintexts (tests.test_ctr.TestCtr.test_nonce_reuse_leaks_xor_of_plaintexts) ... ok
+test_other_record_context_is_not_detected (tests.test_ctr.TestCtr.test_other_record_context_is_not_detected) ... ok
+test_round_trip (tests.test_ctr.TestCtr.test_round_trip) ... ok
+test_same_text_gives_different_blobs (tests.test_ctr.TestCtr.test_same_text_gives_different_blobs) ... ok
+test_short_blob_is_format_error (tests.test_ctr.TestCtr.test_short_blob_is_format_error) ... ok
+test_targeted_edit_is_accepted (tests.test_ctr.TestCtr.test_targeted_edit_is_accepted) ... ok
+test_wrong_key_gives_garbage_without_error (tests.test_ctr.TestCtr.test_wrong_key_gives_garbage_without_error) ... ok
+test_check_happens_before_any_encryption (tests.test_ctr.TestCtrCounterLimit.test_check_happens_before_any_encryption) ... ok
+test_limit_counts_utf8_bytes_not_characters (tests.test_ctr.TestCtrCounterLimit.test_limit_counts_utf8_bytes_not_characters) ... ok
+test_limit_is_2_to_the_32_blocks_of_16_bytes (tests.test_ctr.TestCtrCounterLimit.test_limit_is_2_to_the_32_blocks_of_16_bytes) ... ok
+test_message_exactly_at_the_limit_is_accepted (tests.test_ctr.TestCtrCounterLimit.test_message_exactly_at_the_limit_is_accepted) ... ok
+test_message_one_byte_over_the_limit_is_refused (tests.test_ctr.TestCtrCounterLimit.test_message_one_byte_over_the_limit_is_refused) ... ok
+test_why_the_limit_exists_library_carries_into_the_nonce (tests.test_ctr.TestCtrCounterLimit.test_why_the_limit_exists_library_carries_into_the_nonce) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK

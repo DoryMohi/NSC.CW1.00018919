@@ -1,0 +1,40 @@
+Command: python -m src.demo
+Date: Sun Nov 29 18:19:17 +05 2026
+Python: Python 3.15.2
+
+======================================================================
+MODE: AES-GCM
+======================================================================
+
+Attack: Flip one bit in the encrypted notes of record 2
+  Result: DETECTED - authentication failed. No data was returned.
+
+Attack: Change the plaintext severity of record 2 to 'low'
+  Result: DETECTED - authentication failed. No data was returned.
+
+Attack: Copy another record's encrypted notes into record 2
+  Result: DETECTED - authentication failed. No data was returned.
+
+======================================================================
+MODE: AES-CTR
+======================================================================
+
+Attack: Flip one bit in the encrypted notes of record 2
+  Result: NOT DETECTED - the program accepted the data.
+  severity : medium (original: medium)
+  notes    : 'Malware!sample found on a test workstation (fictional).'
+  original : 'Malware sample found on a test workstation (fictional).'
+
+Attack: Change the plaintext severity of record 2 to 'low'
+  Result: NOT DETECTED - the program accepted the data.
+  severity : low (original: medium)
+  notes    : 'Malware sample found on a test workstation (fictional).'
+  original : 'Malware sample found on a test workstation (fictional).'
+
+Attack: Copy another record's encrypted notes into record 2
+  Result: NOT DETECTED - the program accepted the data.
+  severity : medium (original: medium)
+  notes    : 'Phishing email impersonating the help desk (fictional).'
+  original : 'Malware sample found on a test workstation (fictional).'
+  donor    : 'Phishing email impersonating the help desk (fictional).' (record 3)
+

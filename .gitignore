@@ -1,0 +1,8 @@
+.venv/
+keys/
+*.db
+__pycache__/
+.DS_Store
+*.docx
+*.png
+*.zip

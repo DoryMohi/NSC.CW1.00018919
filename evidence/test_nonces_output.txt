@@ -1,0 +1,13 @@
+Command: python -m unittest tests.test_nonces -v
+Date: Sun Nov 29 18:19:16 +05 2026
+Python: Python 3.15.2
+
+test_100000_encryptions_give_100000_different_nonces (tests.test_nonces.TestCtrNonceScale.test_100000_encryptions_give_100000_different_nonces) ... ok
+test_vault_stores_only_distinct_nonces_after_adds_and_updates (tests.test_nonces.TestCtrNonceScale.test_vault_stores_only_distinct_nonces_after_adds_and_updates) ... ok
+test_100000_encryptions_give_100000_different_nonces (tests.test_nonces.TestGcmNonceScale.test_100000_encryptions_give_100000_different_nonces) ... ok
+test_vault_stores_only_distinct_nonces_after_adds_and_updates (tests.test_nonces.TestGcmNonceScale.test_vault_stores_only_distinct_nonces_after_adds_and_updates) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.629s
+
+OK

@@ -1,0 +1,9 @@
+Sun Nov 29 18:19:24 +05 2026
+Python 3.15.2
+Name: cryptography
+Version: 50.0.2
+OpenSSL 4.0.3 29 Sep 2026
+arm64
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131

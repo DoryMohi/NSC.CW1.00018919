@@ -1,0 +1,8 @@
+python: 3.15.2
+cryptography: 50.0.2
+platform: macOS-27.2.1-arm64-arm-64bit-Mach-O
+machine: arm64
+variant: same interface (Cipher + mode for both), bytes input, alternating order
+sizes_bytes: [64, 1024, 65536, 1048576, 10485760]
+trials_per_case: 30 (after 3 warm-up runs)
+timer: time.perf_counter_ns

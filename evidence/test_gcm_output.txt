@@ -1,0 +1,20 @@
+Command: python -m unittest tests.test_gcm -v
+Date: Sun Nov 29 18:19:15 +05 2026
+Python: Python 3.15.2
+
+test_aad_boundaries_are_unambiguous (tests.test_gcm.TestGcm.test_aad_boundaries_are_unambiguous) ... ok
+test_changed_ciphertext_is_rejected (tests.test_gcm.TestGcm.test_changed_ciphertext_is_rejected) ... ok
+test_changed_severity_is_rejected (tests.test_gcm.TestGcm.test_changed_severity_is_rejected) ... ok
+test_changed_tag_is_rejected (tests.test_gcm.TestGcm.test_changed_tag_is_rejected) ... ok
+test_other_record_id_is_rejected (tests.test_gcm.TestGcm.test_other_record_id_is_rejected) ... ok
+test_round_trip (tests.test_gcm.TestGcm.test_round_trip) ... ok
+test_same_text_gives_different_blobs (tests.test_gcm.TestGcm.test_same_text_gives_different_blobs) ... ok
+test_short_blob_is_format_error (tests.test_gcm.TestGcm.test_short_blob_is_format_error) ... ok
+test_wrong_key_is_rejected (tests.test_gcm.TestGcm.test_wrong_key_is_rejected) ... ok
+test_every_aad_component_is_authenticated (tests.test_gcm.TestGcmAadCoverage.test_every_aad_component_is_authenticated) ... ok
+test_format_version_byte_is_authenticated (tests.test_gcm.TestGcmAadCoverage.test_format_version_byte_is_authenticated) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
